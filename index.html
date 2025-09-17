@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio ABP4</title>
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+    <header>
+    <h1>Arreglos y Ciclos</h1>
+    </header>
+
+    <main>
+        <!-- 1. Arreglo de dobles -->
+        <section>
+            <h2>1.- Crear arreglo de dobles</h2>
+            <label for="numDobles">Ingrese un número (n):</label>
+            <input type="number" id="numDobles" min="1" value="5">
+            <button id="btnDobles">Generar</button>
+            <p id="resultado1"></p>
+        </section>
+
+        <!-- 2. Mayor en arreglo -->
+        <section>
+            <h2>2.- Mayor en arreglo de 10 números</h2>
+            <label>Ingrese 10 números separados por coma:</label>
+            <input type="text" id="arregloMayor" value="5,12,3,44,7,22,8,9,100,6">
+            <button id="btnMayor">Calcular</button>
+            <p id="resultado2"></p>
+        </section>
+
+        <!-- 3. Día de la semana -->
+        <section>
+            <h2>3.- Día de la semana</h2>
+            <label for="numDia">Número (1 = Lunes, 7 = Domingo):</label>
+            <input type="number" id="numDia" min="1" max="7" value="1">
+            <button id="btnDia">Obtener Día</button>
+            <p id="resultado3"></p>
+        </section>
+
+        <!-- 4. Buscar elemento -->
+        <section>
+            <h2>4.- Buscar elemento en arreglo</h2>
+            <label>Arreglo de números (máx 100, separados por coma):</label>
+            <input type="text" id="arregloBuscar" value="1,3,5,7,9">
+            <label>Elemento a buscar:</label>
+            <input type="number" id="elementoBuscar" value="7">
+            <button id="btnBuscar">Buscar</button>
+            <p id="resultado4"></p>
+        </section>
+
+        <!-- 5. Ordenar arreglo -->
+        <section>
+            <h2>5.- Ordenar arreglo ascendente</h2>
+            <label>Arreglo de números desordenados (separados por coma):</label>
+            <input type="text" id="arregloOrdenar" value="5,1,4,2,8">
+            <button id="btnOrdenar">Ordenar</button>
+            <p id="resultado5"></p>
+        </section>
+    </main>
+
+    <script src="assets/js/ejercicios.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
